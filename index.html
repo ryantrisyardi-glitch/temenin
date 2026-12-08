@@ -229,6 +229,32 @@ footer{background:#0e0b1a;padding:32px clamp(16px,5%,80px);display:flex;align-it
   .mfeats{grid-template-columns:1fr;}
 }
 @media(max-width:580px){.stp-grid{grid-template-columns:1fr;}}
+
+/* ===== Tema v2: dipakai bersama di index, karir, tos ===== */
+:root{--vi:#7C3AED;--grad:linear-gradient(135deg,#F72585 0%,#B5179E 55%,#7C3AED 100%);--dark:linear-gradient(160deg,#1A1025 0%,#2B1453 100%)}
+:focus-visible{outline:3px solid var(--vi);outline-offset:3px;border-radius:8px}
+nav{top:12px;left:clamp(10px,2.5%,40px);right:clamp(10px,2.5%,40px);padding:0 14px 0 22px;border-radius:60px;background:rgba(255,255,255,.82);border:1.5px solid rgba(124,58,237,.14);box-shadow:0 8px 32px rgba(26,16,37,.07)}
+.nlinks a.pg{color:var(--vi);font-weight:700}
+.nbtn,.bpk,.fp.on,.dn{background:var(--grad);border:0}
+.nbtn:hover,.bpk:hover{background:var(--grad);filter:brightness(.93) saturate(1.15)}
+h1.ht .acc{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1.ht .acc::after{display:none}
+.bl1{background:radial-gradient(circle,#F4D9FF 0%,transparent 70%)}
+.pkc{border-radius:28px}.pkc:hover{transform:translateY(-8px)}
+.uc::before{background:var(--grad)}
+#how,#newlaunch,#cta{background:var(--dark)}
+.xg{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.xc{border-radius:32px;padding:clamp(26px,4vw,44px);display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.xc h3{font-family:var(--df);font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.xc p{font-size:.95rem;max-width:36ch}
+.xc.k{background:var(--grad);color:#fff}.xc.k p{color:rgba(255,255,255,.85)}
+.xc.t{background:#fff;border:1.5px solid var(--sand2)}.xc.t p{color:var(--inkl)}
+.xc .xb{margin-top:auto;padding:12px 26px;border-radius:50px;font-weight:700;font-size:.88rem;display:inline-block}
+.xc.k .xb{background:#fff;color:var(--pkd)}.xc.t .xb{background:var(--ink);color:#fff}
+.xc .xb:hover{transform:translateY(-2px)}
+#more{padding:90px clamp(16px,5%,80px) 20px;background:var(--cr)}
+@media(max-width:700px){.xg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -239,7 +265,8 @@ footer{background:#0e0b1a;padding:32px clamp(16px,5%,80px);display:flex;align-it
     <li><a href="#how">Cara Kerja</a></li>
     <li><a href="#packages">Layanan</a></li>
     <li><a href="#usp">Kenapa Kami</a></li>
-    <li><a href="#disclaimer">Ketentuan</a></li>
+    <li><a class="pg" href="karir.html">Karir</a></li>
+    <li><a class="pg" href="tos.html">Ketentuan</a></li>
   </ul>
   <button class="nbtn" onclick="go('#packages')">Pilih Layanan ↓</button>
 </nav>
@@ -337,7 +364,18 @@ footer{background:#0e0b1a;padding:32px clamp(16px,5%,80px);display:flex;align-it
     <div class="di rv" style="transition-delay:.3s"><div class="dn">07</div><div class="dt">Talent berhak <strong>menolak atau menghentikan sesi</strong> jika klien berperilaku di luar norma. Deposit hangus, tidak bisa negosiasi.</div></div>
     <div class="di rv" style="transition-delay:.35s"><div class="dn">08</div><div class="dt">Paket baru (keluar.in, keramas.in, seger.in): masa <strong>early access berlaku</strong> — harga & fitur dapat berubah sewaktu-waktu.</div></div>
     <div class="di rv" style="transition-delay:.4s"><div class="dn">09</div><div class="dt">Seluruh sesi diawasi standar OJP. Pelanggaran dilaporkan ke <strong>Divisi Perasaan Tersakiti</strong> kami yang tidak pernah libur.</div></div>
-    <div class="di rv" style="transition-delay:.45s"><div class="dn">10</div><div class="dt">Ketentuan lengkap tersedia di <strong>temen.in/tos</strong>. Baca sebelum booking — atau setidaknya pura-pura sudah membaca.</div></div>
+    <div class="di rv" style="transition-delay:.45s"><div class="dn">10</div><div class="dt">Ketentuan lengkap tersedia di <a href="tos.html"><strong>temen.in/tos</strong></a>. Baca sebelum booking — atau setidaknya pura-pura sudah membaca.</div></div>
+  </div>
+  <a class="bgh" href="tos.html" style="display:inline-block;margin-top:28px">Baca ketentuan lengkap →</a>
+</section>
+
+<section id="more">
+  <div class="eye">Lebih Dekat</div>
+  <h2 class="sh2">Kenal Kami Lebih Jauh</h2>
+  <p class="ssub">Mau tahu aturan mainnya, atau malah mau ikut main? Dua-duanya ada.</p>
+  <div class="xg">
+    <div class="xc k"><h3>Gabung bagian dari masalah.</h3><p>16 posisi terbuka, dari CEO sampai Content Creator. Kompensasi dibayar dalam OJP Credits.</p><a class="xb" href="karir.html">Lihat lowongan →</a></div>
+    <div class="xc t"><h3>Syarat & Ketentuan</h3><p>12 pasal resmi dari OJP™. Dibaca dengan saksama, atau setidaknya pura-pura.</p><a class="xb" href="tos.html">Baca ketentuan →</a></div>
   </div>
 </section>
 
@@ -348,6 +386,8 @@ footer{background:#0e0b1a;padding:32px clamp(16px,5%,80px);display:flex;align-it
   <div class="cbtns">
     <button class="bpk" onclick="go('#packages')">🎯 Pilih Layanan Sekarang</button>
     <a href="https://wa.me/6281234567890" class="bwh">💬 WhatsApp Kami</a>
+    <a href="karir.html" class="bwh">💼 Karir</a>
+    <a href="tos.html" class="bwh">📄 Syarat & Ketentuan</a>
   </div>
   <div class="cc">
     <span>📱 0812-3456-7890</span><span>·</span>
@@ -358,8 +398,8 @@ footer{background:#0e0b1a;padding:32px clamp(16px,5%,80px);display:flex;align-it
 
 <footer>
   <div class="flogo">temen<span>.in</span></div>
-  <div class="fcopy">© 2025 temen.in · Teman Sewaan, Rasa Tidak Murahan</div>
-  <div class="flinks"><a href="#">Tentang Kami</a><a href="#">Daftar Talent</a><a href="#">Syarat & Ketentuan</a></div>
+  <div class="fcopy">© 2026 temen.in · Teman Sewaan, Rasa Tidak Murahan</div>
+  <div class="flinks"><a href="karir.html">Karir</a><a href="tos.html">Syarat & Ketentuan</a></div>
 </footer>
 
 <div class="ov" id="ov" onclick="closeMod(event)">

@@ -18,3 +18,16 @@ h1{font-family:var(--df);font-size:clamp(2.3rem,5.5vw,4rem);font-weight:800;line
 .foot{border-top:1.5px solid var(--sand2);padding:28px clamp(16px,5%,80px);text-align:center;font-size:.8rem;color:var(--inkl)}
 .foot b{display:block;color:var(--ink);margin-bottom:4px}
 @media(max-width:640px){.nl a:not(.btn){display:none}}
+
+/* ===== Tema v2 (sama dengan index.html) ===== */
+:root{--vi:#7C3AED;--grad:linear-gradient(135deg,#F72585 0%,#B5179E 55%,#7C3AED 100%)}
+body{overflow-x:hidden}
+nav{top:12px;margin:12px clamp(10px,2.5%,40px) 0;padding:0 14px 0 22px;border-radius:60px;background:rgba(255,255,255,.82);border:1.5px solid rgba(124,58,237,.14);box-shadow:0 8px 32px rgba(26,16,37,.07)}
+.nl a.on{color:var(--vi);font-weight:700}
+.btn,.nl a.btn{background:var(--grad);color:#fff}
+.btn:hover{background:var(--grad);filter:brightness(.93) saturate(1.15)}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;top:-60px;right:0;width:420px;height:420px;background:radial-gradient(circle,#F4D9FF,transparent 70%);z-index:-1;pointer-events:none}
+.pill{background:#F3E8FF;color:#6D28D9}
+:focus-visible{outline-color:var(--vi)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
